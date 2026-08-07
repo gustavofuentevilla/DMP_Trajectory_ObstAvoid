@@ -40,7 +40,7 @@ obstacles.alpha = [pi/4;
                    pi/9];               % Ellipse rotation angles
 
 % Potential parameters
-pot_par.A = 10;
+pot_par.A = 100;
 pot_par.eta = 1;
 
 % Execute DMP with volumetric obstacles avoidance

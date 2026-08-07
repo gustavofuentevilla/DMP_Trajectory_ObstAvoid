@@ -61,7 +61,7 @@ for i = 1:n_obst
     zlabel("$U(x)$")
     xlim([L_1_l, L_1_u])
     ylim([L_2_l, L_2_u])
-    zlim([-10, 10])
+    % zlim([-10, 10])
     xticks([L_1_l, L_1_u])
     yticks([L_2_l, L_2_u])
     colormap(parula(15));
