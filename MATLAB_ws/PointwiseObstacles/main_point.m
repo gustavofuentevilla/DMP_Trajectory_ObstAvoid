@@ -7,7 +7,7 @@ Init
 
 %% Load data
 
-data = readmatrix("data/ErgTraj.csv");
+data = readmatrix("ErgTraj.csv");
 
 Time = data(:,1);
 x_Erg = data(:,2);
@@ -36,7 +36,7 @@ P = [p_1; p_2];
 % Ideal DMP execution
 % ExeDMP = dmp_execute(LearntDMP, LearntDMP.tau);
 
-% DMP execution with obstacule avoidance
+% DMP execution with obstacle avoidance
 ExeDMP = dmp_execute_pointOA(LearntDMP, LearntDMP.tau, P);
 
 % Extract results
